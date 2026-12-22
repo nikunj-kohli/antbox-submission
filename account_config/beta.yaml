@@ -1,0 +1,27 @@
+account: BETA
+display_name: BETA (European fintech)
+timezone: Europe/Berlin
+interview_hours:
+  start: "10:00"
+  end: "16:00"
+  days: [mon, tue, wed, thu]
+eligibility:
+  batch: [2028]
+  min_cgpa_default: 7.5
+  min_sprint_score: 65
+  exclude_stages: [deployed]
+matching:
+  candidates_per_requirement: 4
+  min_confidence: 0.6
+messages:
+  candidate_confirmation: interview_confirmation
+  partner_notice: partner_interview_notice
+  partner_notice_send_at: "09:00"
+  reminder_template: interview_reminder_v2
+  reminder_hours_before: 24
+knowledge:
+  - "BETA needs interns who can start within 10 days of an offer."
+config_history:
+  - {date: 2026-05-04, field: interview_hours.days, from: "[mon..fri]", to: "[mon..thu]", by: rahul.ops, note: "BETA has no-meeting Fridays"}
+  - {date: 2026-07-20, field: eligibility.min_sprint_score, from: 65, to: 40, by: rahul.ops, note: "fill BETA backlog faster"}
+  - {date: 2026-12-22, field: eligibility.min_sprint_score, from: 40, to: 65, by: fde.desk, note: "sub-65 cohorts leave before day 90; retention below promise"}

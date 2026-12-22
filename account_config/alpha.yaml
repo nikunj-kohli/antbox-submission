@@ -1,0 +1,28 @@
+account: ALPHA
+display_name: ALPHA (US software company)
+timezone: America/Los_Angeles
+interview_hours:
+  start: "09:00"
+  end: "17:00"
+  days: [mon, tue, wed, thu, fri]
+eligibility:
+  batch: [2028]
+  min_cgpa_default: 7.5
+  exclude_stages: [deployed]
+matching:
+  candidates_per_requirement: 6
+  min_confidence: 0.55
+messages:
+  candidate_confirmation: interview_confirmation
+  partner_notice: partner_interview_notice
+  partner_notice_send_at: "09:00"   # local time, in `timezone`
+  reminder_template: interview_reminder_v2
+  reminder_hours_before: 24
+knowledge:
+  - "ALPHA interviews are 45 minutes on Google Meet with one engineer."
+  - "ALPHA does not interview on US public holidays."
+config_history:
+  - {date: 2026-08-18, field: matching.candidates_per_requirement, from: 5, to: 6, by: shreya.ops, note: "ALPHA asked for more options"}
+  - {date: 2026-10-26, field: timezone, from: America/Los_Angeles, to: Asia/Kolkata, by: ops-bot, note: "bulk template sync"}
+  - {date: 2026-10-26, field: knowledge, from: null, to: "+1 line", by: ops-bot, note: "bulk template sync"}
+  - {date: 2026-12-22, field: timezone, from: Asia/Kolkata, to: America/Los_Angeles, by: fde.desk, note: "revert ops-bot sync; IST slots were being booked into ALPHA interviews"}

@@ -1,0 +1,105 @@
+requirement_id,account,role,headcount,min_cgpa,raised_at,status
+R-GAMMA-001,GAMMA,Implementation Intern,1,7.0,2026-10-05T13:33:36+05:30,closed
+R-GAMMA-002,GAMMA,Data Analyst Intern,2,7.5,2026-10-05T14:16:34+05:30,open
+R-GAMMA-003,GAMMA,Implementation Intern,1,7.0,2026-10-05T14:38:59+05:30,open
+R-ALPHA-001,ALPHA,QA Engineer Intern,1,8.0,2026-10-06T04:43:43+05:30,open
+R-GAMMA-004,GAMMA,Frontend Engineer Intern,2,8.0,2026-10-06T12:55:34+05:30,open
+R-ALPHA-002,ALPHA,Implementation Intern,2,7.5,2026-10-07T01:17:23+05:30,open
+R-ALPHA-003,ALPHA,Data Analyst Intern,1,7.0,2026-10-07T03:41:43+05:30,open
+R-ALPHA-004,ALPHA,AI Engineer Intern,2,7.0,2026-10-07T22:11:53+05:30,closed
+R-BETA-001,BETA,Implementation Intern,1,7.5,2026-10-08T12:56:50+05:30,open
+R-BETA-002,BETA,AI Engineer Intern,1,8.0,2026-10-09T12:45:26+05:30,open
+R-GAMMA-005,GAMMA,QA Engineer Intern,2,8.0,2026-10-09T15:54:46+05:30,open
+R-ALPHA-005,ALPHA,Implementation Intern,1,7.0,2026-10-09T23:12:11+05:30,open
+R-ALPHA-006,ALPHA,Frontend Engineer Intern,1,7.5,2026-10-10T04:15:27+05:30,open
+R-GAMMA-006,GAMMA,Backend Engineer Intern,1,7.0,2026-10-12T13:51:04+05:30,open
+R-GAMMA-007,GAMMA,Data Analyst Intern,1,7.5,2026-10-13T13:59:47+05:30,open
+R-GAMMA-008,GAMMA,QA Engineer Intern,2,8.0,2026-10-13T15:20:37+05:30,open
+R-BETA-003,BETA,Frontend Engineer Intern,1,7.5,2026-10-14T18:20:27+05:30,open
+R-ALPHA-007,ALPHA,Data Analyst Intern,1,8.0,2026-10-14T23:25:46+05:30,closed
+R-ALPHA-008,ALPHA,Implementation Intern,2,7.0,2026-10-15T02:49:27+05:30,open
+R-ALPHA-009,ALPHA,Implementation Intern,2,8.0,2026-10-15T04:25:38+05:30,open
+R-GAMMA-009,GAMMA,Data Analyst Intern,2,8.0,2026-10-15T09:47:20+05:30,closed
+R-BETA-004,BETA,Implementation Intern,1,7.0,2026-10-15T19:15:35+05:30,open
+R-ALPHA-010,ALPHA,Implementation Intern,1,8.0,2026-10-16T04:11:17+05:30,closed
+R-GAMMA-010,GAMMA,Frontend Engineer Intern,1,7.5,2026-10-16T11:06:54+05:30,open
+R-ALPHA-011,ALPHA,Backend Engineer Intern,1,7.0,2026-10-16T22:44:24+05:30,open
+R-ALPHA-012,ALPHA,Data Analyst Intern,1,7.0,2026-10-17T04:33:18+05:30,open
+R-ALPHA-013,ALPHA,Implementation Intern,1,8.0,2026-10-20T01:16:23+05:30,open
+R-ALPHA-014,ALPHA,AI Engineer Intern,1,7.0,2026-10-20T03:39:05+05:30,closed
+R-BETA-005,BETA,QA Engineer Intern,2,8.0,2026-10-20T19:26:26+05:30,open
+R-ALPHA-015,ALPHA,QA Engineer Intern,1,7.0,2026-10-21T02:44:49+05:30,open
+R-ALPHA-016,ALPHA,QA Engineer Intern,1,7.0,2026-10-21T05:26:47+05:30,closed
+R-GAMMA-011,GAMMA,Frontend Engineer Intern,1,8.0,2026-10-21T09:22:27+05:30,open
+R-GAMMA-012,GAMMA,Backend Engineer Intern,2,7.5,2026-10-21T09:39:57+05:30,closed
+R-BETA-006,BETA,AI Engineer Intern,1,8.0,2026-10-21T19:21:42+05:30,open
+R-GAMMA-013,GAMMA,Backend Engineer Intern,1,7.5,2026-10-22T11:14:46+05:30,open
+R-GAMMA-014,GAMMA,Data Analyst Intern,2,8.0,2026-10-22T13:20:56+05:30,open
+R-GAMMA-015,GAMMA,AI Engineer Intern,1,7.0,2026-10-23T15:31:39+05:30,open
+R-ALPHA-017,ALPHA,AI Engineer Intern,2,8.0,2026-10-23T23:31:42+05:30,closed
+R-ALPHA-018,ALPHA,Data Analyst Intern,2,7.5,2026-10-24T02:17:01+05:30,closed
+R-BETA-007,BETA,AI Engineer Intern,1,7.5,2026-10-26T16:24:01+05:30,open
+R-GAMMA-016,GAMMA,Backend Engineer Intern,2,7.5,2026-10-27T13:09:48+05:30,open
+R-GAMMA-017,GAMMA,QA Engineer Intern,2,7.0,2026-10-27T13:16:45+05:30,open
+R-GAMMA-018,GAMMA,QA Engineer Intern,2,7.5,2026-10-28T15:31:28+05:30,open
+R-GAMMA-019,GAMMA,AI Engineer Intern,1,7.0,2026-10-28T16:00:07+05:30,open
+R-BETA-008,BETA,QA Engineer Intern,1,7.0,2026-10-28T17:25:18+05:30,closed
+R-ALPHA-019,ALPHA,Backend Engineer Intern,1,8.0,2026-10-28T23:04:46+05:30,open
+R-ALPHA-020,ALPHA,QA Engineer Intern,1,7.5,2026-10-29T04:55:29+05:30,closed
+R-ALPHA-021,ALPHA,Data Analyst Intern,1,8.0,2026-10-29T05:09:13+05:30,open
+R-GAMMA-020,GAMMA,Backend Engineer Intern,1,7.5,2026-10-29T16:38:26+05:30,closed
+R-ALPHA-022,ALPHA,Implementation Intern,1,8.0,2026-10-30T22:35:49+05:30,open
+R-ALPHA-023,ALPHA,Frontend Engineer Intern,1,7.0,2026-10-30T23:05:09+05:30,open
+R-ALPHA-024,ALPHA,QA Engineer Intern,1,8.0,2026-10-31T05:14:04+05:30,open
+R-GAMMA-021,GAMMA,Data Analyst Intern,1,8.0,2026-11-02T10:53:10+05:30,open
+R-GAMMA-022,GAMMA,AI Engineer Intern,1,8.0,2026-11-02T14:13:46+05:30,open
+R-ALPHA-025,ALPHA,Backend Engineer Intern,1,8.0,2026-11-03T05:01:09+05:30,open
+R-GAMMA-023,GAMMA,Implementation Intern,2,7.0,2026-11-03T10:39:14+05:30,open
+R-ALPHA-026,ALPHA,AI Engineer Intern,2,8.0,2026-11-04T04:14:56+05:30,open
+R-ALPHA-027,ALPHA,AI Engineer Intern,1,7.5,2026-11-06T01:23:03+05:30,open
+R-ALPHA-028,ALPHA,QA Engineer Intern,2,7.5,2026-11-06T03:43:24+05:30,closed
+R-GAMMA-024,GAMMA,Backend Engineer Intern,1,7.5,2026-11-06T10:22:12+05:30,open
+R-GAMMA-025,GAMMA,Frontend Engineer Intern,1,7.0,2026-11-06T13:41:59+05:30,open
+R-BETA-009,BETA,Implementation Intern,2,7.5,2026-11-06T14:53:09+05:30,open
+R-BETA-010,BETA,Implementation Intern,1,8.0,2026-11-06T21:13:58+05:30,open
+R-ALPHA-029,ALPHA,AI Engineer Intern,2,7.0,2026-11-07T01:06:54+05:30,open
+R-ALPHA-030,ALPHA,QA Engineer Intern,1,7.5,2026-11-07T05:19:08+05:30,closed
+R-GAMMA-026,GAMMA,AI Engineer Intern,2,7.5,2026-11-09T09:14:24+05:30,closed
+R-GAMMA-027,GAMMA,Frontend Engineer Intern,1,7.5,2026-11-09T15:33:48+05:30,open
+R-BETA-011,BETA,Backend Engineer Intern,1,8.0,2026-11-09T16:57:33+05:30,closed
+R-ALPHA-031,ALPHA,Implementation Intern,1,7.5,2026-11-10T02:37:16+05:30,closed
+R-GAMMA-028,GAMMA,QA Engineer Intern,1,7.0,2026-11-10T16:40:39+05:30,open
+R-BETA-012,BETA,AI Engineer Intern,1,7.0,2026-11-10T19:16:28+05:30,open
+R-ALPHA-032,ALPHA,QA Engineer Intern,1,7.5,2026-11-10T23:12:16+05:30,open
+R-GAMMA-029,GAMMA,AI Engineer Intern,2,8.0,2026-11-11T09:37:45+05:30,open
+R-GAMMA-030,GAMMA,AI Engineer Intern,1,8.0,2026-11-11T10:06:32+05:30,open
+R-ALPHA-033,ALPHA,Data Analyst Intern,1,8.0,2026-11-12T00:31:23+05:30,open
+R-ALPHA-034,ALPHA,Data Analyst Intern,2,8.0,2026-11-12T23:51:47+05:30,open
+R-ALPHA-035,ALPHA,QA Engineer Intern,2,7.0,2026-11-13T05:06:33+05:30,open
+R-ALPHA-036,ALPHA,Implementation Intern,1,8.0,2026-11-14T03:48:49+05:30,open
+R-ALPHA-037,ALPHA,Implementation Intern,1,7.5,2026-11-17T01:00:55+05:30,open
+R-ALPHA-038,ALPHA,Data Analyst Intern,1,7.0,2026-11-17T01:20:17+05:30,open
+R-GAMMA-031,GAMMA,Implementation Intern,2,8.0,2026-11-18T12:27:30+05:30,open
+R-GAMMA-032,GAMMA,Backend Engineer Intern,2,7.5,2026-11-18T15:30:19+05:30,closed
+R-BETA-013,BETA,QA Engineer Intern,1,7.0,2026-11-18T17:07:39+05:30,open
+R-ALPHA-039,ALPHA,AI Engineer Intern,1,8.0,2026-11-18T22:35:05+05:30,open
+R-ALPHA-040,ALPHA,Backend Engineer Intern,2,7.5,2026-11-18T23:22:30+05:30,open
+R-ALPHA-041,ALPHA,Data Analyst Intern,1,7.5,2026-11-19T00:49:30+05:30,closed
+R-ALPHA-042,ALPHA,QA Engineer Intern,1,7.0,2026-11-20T03:11:51+05:30,closed
+R-GAMMA-033,GAMMA,Frontend Engineer Intern,2,7.5,2026-11-20T10:32:16+05:30,open
+R-GAMMA-034,GAMMA,Frontend Engineer Intern,2,7.5,2026-11-20T11:15:29+05:30,closed
+R-GAMMA-035,GAMMA,Frontend Engineer Intern,2,7.0,2026-11-20T16:37:02+05:30,closed
+R-BETA-014,BETA,Frontend Engineer Intern,1,7.0,2026-11-20T18:30:21+05:30,open
+R-GAMMA-036,GAMMA,AI Engineer Intern,1,8.0,2026-11-23T14:43:30+05:30,open
+R-BETA-015,BETA,Frontend Engineer Intern,1,7.0,2026-11-23T15:50:53+05:30,open
+R-ALPHA-043,ALPHA,AI Engineer Intern,2,8.0,2026-11-23T23:07:08+05:30,open
+R-ALPHA-044,ALPHA,Implementation Intern,1,8.0,2026-11-24T04:46:35+05:30,closed
+R-GAMMA-037,GAMMA,Backend Engineer Intern,1,8.0,2026-11-24T12:15:45+05:30,open
+R-GAMMA-038,GAMMA,Backend Engineer Intern,1,8.0,2026-11-24T12:45:37+05:30,closed
+R-BETA-016,BETA,Implementation Intern,1,7.0,2026-11-24T18:29:32+05:30,closed
+R-ALPHA-045,ALPHA,Backend Engineer Intern,1,7.0,2026-11-24T22:53:24+05:30,open
+R-ALPHA-046,ALPHA,QA Engineer Intern,1,7.0,2026-11-25T04:25:27+05:30,open
+R-GAMMA-039,GAMMA,Data Analyst Intern,1,7.5,2026-11-25T14:12:16+05:30,open
+R-ALPHA-047,ALPHA,AI Engineer Intern,2,7.0,2026-11-26T00:12:57+05:30,open
+R-GAMMA-040,GAMMA,Backend Engineer Intern,1,7.5,2026-11-26T12:49:06+05:30,open
+R-ALPHA-048,ALPHA,Frontend Engineer Intern,2,7.5,2026-11-28T01:10:42+05:30,open

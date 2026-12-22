@@ -1,0 +1,27 @@
+account: GAMMA
+display_name: GAMMA (Indian healthtech)
+timezone: Asia/Kolkata
+interview_hours:
+  start: "10:00"
+  end: "18:00"
+  days: [mon, tue, wed, thu, fri]
+eligibility:
+  batch: [2028]
+  min_cgpa_default: 7.0
+  exclude_stages: [deployed]
+matching:
+  candidates_per_requirement: 5
+  min_confidence: 0.5
+messages:
+  candidate_confirmation: interview_confirmation
+  partner_notice: partner_interview_notice
+  partner_notice_send_at: "09:00"
+  reminder_template: interview_reminder_v2
+  reminder_hours_before: 24
+  # WhatsApp templates must be approved by Meta before use. Approved: interview_reminder_v1, interview_reminder_v2
+knowledge:
+  - "GAMMA interviews happen at their Bhubaneswar office or on Zoom."
+config_history:
+  - {date: 2026-09-07, field: matching.min_confidence, from: 0.6, to: 0.5, by: neha.ops, note: "more candidates per run"}
+  - {date: 2026-10-19, field: messages.reminder_template, from: interview_reminder_v2, to: interview_reminder_v3, by: neha.ops, note: "new reminder copy from marketing"}
+  - {date: 2026-12-22, field: messages.reminder_template, from: interview_reminder_v3, to: interview_reminder_v2, by: fde.desk, note: "v3 not Meta-approved; 111 reminders failed, no-shows above promise"}
